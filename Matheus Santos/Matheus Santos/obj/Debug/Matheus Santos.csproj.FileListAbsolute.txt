@@ -1,0 +1,11 @@
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\bin\Debug\Matheus Santos.exe.config
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\bin\Debug\Matheus Santos.exe
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\bin\Debug\Matheus Santos.pdb
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\obj\Debug\Matheus Santos.csproj.AssemblyReference.cache
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\obj\Debug\Matheus Santos.csproj.SuggestedBindingRedirects.cache
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\obj\Debug\Matheus_Santos.Form1.resources
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\obj\Debug\Matheus_Santos.Properties.Resources.resources
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\obj\Debug\Matheus Santos.csproj.GenerateResource.cache
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\obj\Debug\Matheus Santos.csproj.CoreCompileInputs.cache
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\obj\Debug\Matheus Santos.exe
+C:\Users\etec\source\repos\Matheus Santos\Matheus Santos\obj\Debug\Matheus Santos.pdb
